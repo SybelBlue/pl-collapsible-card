@@ -2,8 +2,8 @@ version = 4
 
 [[package]]
 name = "prairielearn-schemas"
-revision = "851c5c110429e24b26df685e564446747f820c31"
+revision = "c29c8f3da522d96a77522fca862cd29b673d4eff"
 
 [[package]]
 name = "prairielearn-htmlmustache"
-revision = "851c5c110429e24b26df685e564446747f820c31"
+revision = "c29c8f3da522d96a77522fca862cd29b673d4eff"
